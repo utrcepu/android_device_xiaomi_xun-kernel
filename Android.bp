@@ -1,5 +1,2 @@
-kernel_headers {
-    name: "qti_display_kernel_headers",
-    vendor_available: true,
-    recovery_available: true,
-}
+// Provided by hardware/qcom-caf/common/Android.bp in LineageOS 24.0
+// (via generated_kernel_header_defaults + TARGET_KERNEL_SOURCE)
